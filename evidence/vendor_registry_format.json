@@ -1,0 +1,12 @@
+{
+  "scope": "Formatting-only change to third-party model registry; adjacent string literals avoid false API-key identification",
+  "path": "runtime/deps/runtime/h3_v1_20261101_021656_303076/transformers/models/auto/modeling_auto.py",
+  "original_sha256": "bb9ae5973f29cdf8cf71e6a14dd0f0bec9efb4fb1d7ac0f58262fd8f28a4b8b6",
+  "published_sha256": "aa46a7cc14f0d21d27830e95c8bbe057a05e87a7c1508bc033619abc75e07f2f",
+  "python_ast_exact_equal": true,
+  "affected_lines": [
+    620,
+    1101
+  ],
+  "numerical_kernels_changed": false
+}
