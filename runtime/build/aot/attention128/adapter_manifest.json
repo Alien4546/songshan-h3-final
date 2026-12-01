@@ -1,0 +1,11 @@
+{
+  "scope": "host symbol forwarding only; no new device kernel or numerical operation",
+  "source": "/public/home/aclsylqidf/infinifabric-next-staging-m2-20261117/users/76c13c2f2fbc4c338bc3626a76c18df8/h3-finals-recovery/experiments/bn16-numerical-replay-20261130_081348-9c351004/adapter/bm128_host_symbol_adapter.cpp",
+  "source_sha256": "fc23c4567750125bf2b8dffada9a44ffe69c5b9fe2950b95290fbf7899d5f092",
+  "library": "/public/home/aclsylqidf/infinifabric-next-staging-m2-20261117/users/76c13c2f2fbc4c338bc3626a76c18df8/h3-finals-recovery/experiments/bn16-numerical-replay-20261130_081348-9c351004/adapter/libh3_bm128_model_adapter.so",
+  "sha256": "95558315b3bab468f9c8e38a1d09fdef6fc01b4768b694a390a72976ed633ca7",
+  "public_symbol": "launch_h3_nt_mha_bf16_d128_bm32",
+  "target_symbol": "launch_h3_nt_mha_bf16_d128_bm128_bn16_round8",
+  "target_library": "/public/home/aclsylqidf/infinifabric-next-staging-m2-20261117/users/76c13c2f2fbc4c338bc3626a76c18df8/h3-finals-recovery/experiments/d128-bm128_bn16-20261128_154401-75e10873/candidate/h3_nt_mha_bf16_d128_bm128_bn16_round8.so",
+  "target_sha256": "b026e10b4b66ee3144a25c3a6f2ec365361f4292674d015d6cad7fece41e62ac"
+}

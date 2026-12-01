@@ -1,0 +1,20 @@
+{
+  "kernel": "h3_nt_mha_bf16_d128_bm128_bn16_round8",
+  "library": "/public/home/aclsylqidf/infinifabric-next-staging-m2-20261117/users/76c13c2f2fbc4c338bc3626a76c18df8/h3-finals-recovery/experiments/d128-bm128_bn16-20261128_154401-75e10873/candidate/h3_nt_mha_bf16_d128_bm128_bn16_round8.so",
+  "sha256": "b026e10b4b66ee3144a25c3a6f2ec365361f4292674d015d6cad7fece41e62ac",
+  "head_dim": 128,
+  "block_size_m": 128,
+  "block_size_n": 16,
+  "dtype": "BF16",
+  "internal_scale_math": "FP32",
+  "host_scale_abi": "FP64",
+  "target": "gfx936",
+  "wave_size": 64,
+  "num_warps": 4,
+  "num_stages": 1,
+  "module_cache": "device_id_and_context",
+  "triton_version": "3.5.1",
+  "ninetoothed_source_sha256": "3c1de7cf4efee36a76043a2a0087111fadde36a14cdb5fc2d2db6eb0c8c50671",
+  "ntops_attention_source_sha256": "e0de4adb4b52cf20566bcc63efd8cc49de284a8979aaa64abd953e4275aba9cd",
+  "scope": "separate NineToothed AOT candidate; not installed or integrated"
+}
