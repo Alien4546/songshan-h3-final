@@ -1,0 +1,45 @@
+{
+  "selected_run": "fl2va-n16-vae128-trial-20261130_082601-08c65f84",
+  "official_spec": {
+    "width": 768,
+    "height": 928,
+    "steps": 50,
+    "num_frames": 124,
+    "seed": 42,
+    "fps": 24
+  },
+  "official_entry_sha256": "d744878f26759bc090a3e2ed2650f9f503dc717efafe50ddf4336b93f179f69d",
+  "first_frame_sha256": "1e71abf29876f248088a11211a350ed3d26a0c68aa34f6e45738771eb2d45a22",
+  "official_prompt": "A dog falls asleep",
+  "runtime": "runtime",
+  "build": "runtime/build",
+  "d128_target": "runtime/build/aot/attention128/h3_nt_mha_bf16_d128_bm128_bn16_round8.so",
+  "d128_target_sha256": "b026e10b4b66ee3144a25c3a6f2ec365361f4292674d015d6cad7fece41e62ac",
+  "adapter_sha256": "fae77a46294c516777580944bc3f8ac9982db81c13bcaa3cb3049140679a4c46",
+  "vae_sha256": "f12d4905d538f98477e8bdad5557957622d4108b7e039fa2f36dda47703046b3",
+  "dependency_directories": [
+    "deps/support_v1",
+    "deps/runtime/h3_v1_20261101_021656_303076",
+    "deps/runtime/torchvision_h3_20261101_024134_da8f58",
+    "deps/runtime/python_20261030_045651_0257ab"
+  ],
+  "system_runtime_required": {
+    "python": [
+      3,
+      11,
+      9
+    ],
+    "ext_suffix": ".cpython-311-x86_64-linux-gnu.so",
+    "machine": "x86_64",
+    "libc": [
+      "glibc",
+      "2.35"
+    ],
+    "torch": "2.9.0",
+    "torch_distribution": "2.9.0+das.opt1.dtk2604",
+    "hip": "6.3.26093",
+    "cxx11_abi": 1
+  },
+  "selected_numerical_kernels_unchanged": true,
+  "clean_public_checkout_GPU_validation": "pending"
+}

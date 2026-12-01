@@ -1,0 +1,17 @@
+{
+  "python": [
+    3,
+    11,
+    9
+  ],
+  "ext_suffix": ".cpython-311-x86_64-linux-gnu.so",
+  "machine": "x86_64",
+  "libc": [
+    "glibc",
+    "2.35"
+  ],
+  "torch": "2.9.0",
+  "torch_distribution": "2.9.0+das.opt1.dtk2604",
+  "hip": "6.3.26093",
+  "cxx11_abi": 1
+}

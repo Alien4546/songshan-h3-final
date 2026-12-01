@@ -1,0 +1,23 @@
+{
+  "main_repository": "https://github.com/Alien4546/songshan-h3-final",
+  "components": [
+    {
+      "repository": "https://github.com/Alien4546/InfiniCore",
+      "branch": "songshan-h3",
+      "commit": "8122b87f3bcf3595b1db35ca1caeda8002cfc431"
+    },
+    {
+      "repository": "https://github.com/Alien4546/InfiniLM",
+      "branch": "songshan-h3",
+      "commit": "c40d7e8dbdbfd6b5507ee48c609ab423738b6032"
+    },
+    {
+      "repository": "https://github.com/Alien4546/ninetoothed",
+      "branch": "songshan-h3",
+      "commit": "3d1b193060074c1fe50e690ebd88e3be6593fbb3"
+    }
+  ],
+  "ntops_upstream_commit": "9ae4166ad342e4745f0eed13a5a20d069e994fc0",
+  "selected_kernel_sources": "runtime/build/aot/attention128 and attention64 contain actual NineToothed DSL, generated host launchers, embedded code objects and compile metadata",
+  "patches": "patches/ contains changes relative to the retained component implementation; main project commit binds delivered runtime and selected generated kernel sources"
+}
