@@ -8,5 +8,31 @@
     620,
     1101
   ],
-  "numerical_kernels_changed": false
+  "numerical_kernels_changed": false,
+  "additional_format_only_changes": [
+    {
+      "path": "runtime/deps/runtime/h3_v1_20261101_021656_303076/transformers/models/ministral3/configuration_ministral3.py",
+      "original_sha256": "8c82934ac1050c1b54c09529795032c5c09adfcbf9b12885eed6992de8c9d528",
+      "published_sha256": "c7b1a02272668a6dc3fe86fb3e4f8b394d154d3be3bab6a27172d1379b932aa2",
+      "python_ast_exact_equal": true
+    },
+    {
+      "path": "runtime/deps/runtime/h3_v1_20261101_021656_303076/transformers/models/mistral3/configuration_mistral3.py",
+      "original_sha256": "acfa0f2340c18dabcc4e4b99c9262c8df1a015a2639cf1b7127079c9ee8763dd",
+      "published_sha256": "3b7d8b0eb22f7edab065468b33611455eb1c559b606620caa2f4876a3b890fa7",
+      "python_ast_exact_equal": true
+    },
+    {
+      "path": "runtime/deps/runtime/h3_v1_20261101_021656_303076/transformers/models/mistral3/modeling_mistral3.py",
+      "original_sha256": "1b52e1754883263378c2bd5fdb4bcd1020e6a743717086c145179755fa0f8ee9",
+      "published_sha256": "d09e8359246d1b50161347a00870b5903ad9014a5540ae0bcbf909b0be43dfdd",
+      "python_ast_exact_equal": true
+    },
+    {
+      "path": "runtime/deps/runtime/h3_v1_20261101_021656_303076/transformers/models/mistral3/modular_mistral3.py",
+      "original_sha256": "71aa02c8803375c4b173da356077e5c2f8174d56c3968b74f91d08a57e64df3e",
+      "published_sha256": "8f11b9fe2a863b5b80be83f5a59589c902ab458384fe19898e68d075ade60e95",
+      "python_ast_exact_equal": true
+    }
+  ]
 }
