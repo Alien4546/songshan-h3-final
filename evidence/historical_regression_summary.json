@@ -1,0 +1,92 @@
+{
+  "official_spec": {
+    "width": 768,
+    "height": 928,
+    "steps": 50,
+    "num_frames": 124,
+    "seed": 42,
+    "fps": 24
+  },
+  "generation_timings_seconds": {
+    "model.pipeline_create": 0.076,
+    "model.condition_encoder_create_and_load": 23.757,
+    "model.transformer_create_and_load": 14.026,
+    "model.remaining_components_create_and_load": 6.882,
+    "input.files_and_references": 0.29,
+    "input.arguments": 0.0,
+    "compute.condition_encoder": 3.658,
+    "input.video_vae_encode": 5.312,
+    "input.audio_vae_encode": 0.0,
+    "compute.h3_transformer": 398.141,
+    "output.video_vae_decode": 23.53,
+    "output.audio_vae_decode": 1.346,
+    "generation.pipeline_total": 436.254,
+    "output.media_encode": 1.997,
+    "total.end_to_end": 483.284,
+    "pipeline.other_preprocess_scheduler": 4.266
+  },
+  "process_returncode": 0,
+  "process_wall_including_validation_seconds": 643.0660974895582,
+  "installed_libraries_replaced": false,
+  "official_script_modified": false,
+  "official_similarity_score": null,
+  "production_promotion": false,
+  "numerically_nonidentical_H3_candidate": true,
+  "quality_validation": "pending_video_review_and_official_assessment",
+  "experiment_scope": "full official workload for isolated candidate review; not an accepted replacement",
+  "generation_status": "completed",
+  "native_forward_calls": 49,
+  "video": "/public/home/aclsylqidf/infinifabric-next-staging-m2-20261117/users/76c13c2f2fbc4c338bc3626a76c18df8/h3-finals-recovery/results/fl2va-n16-vae128-trial-20261130_082601-08c65f84/dog_falls_asleep.mp4",
+  "media_validation": {
+    "spec": {
+      "width": 768,
+      "height": 928,
+      "steps": 50,
+      "num_frames": 124,
+      "seed": 42,
+      "fps": 24
+    },
+    "candidate_format": {
+      "video_codec": "h264",
+      "pixel_format": "yuv420p",
+      "audio_codec": "aac",
+      "audio_sample_rate": 32000,
+      "audio_channels": 2
+    },
+    "baseline_format": {
+      "video_codec": "h264",
+      "pixel_format": "yuv420p",
+      "audio_codec": "aac",
+      "audio_sample_rate": 32000,
+      "audio_channels": 2
+    },
+    "codecs_and_audio_format_match": true,
+    "video_sha256": "dc5cfa459e552de0360d88d36f4843e3a6e5fa2872edde2bca19a0241fbdb3a0"
+  },
+  "historical_team_N32_VAE128_comparison": {
+    "reference": "/public/home/aclsylqidf/infinifabric-next-staging-m2-20261117/users/76c13c2f2fbc4c338bc3626a76c18df8/h3-finals-recovery/results/fl2va-bm128-vae128-20261128_121618-41d2f444/regression_summary.json",
+    "scope": "Historical team N32/VAE-M128 run, not paired timing or official Baseline",
+    "metrics": {
+      "compute.h3_transformer": {
+        "reference_seconds": 451.55,
+        "candidate_seconds": 398.141,
+        "time_reduction_percent": 11.827926032554537
+      },
+      "output.video_vae_decode": {
+        "reference_seconds": 23.434,
+        "candidate_seconds": 23.53,
+        "time_reduction_percent": -0.4096611760689539
+      },
+      "generation.pipeline_total": {
+        "reference_seconds": 485.68,
+        "candidate_seconds": 436.254,
+        "time_reduction_percent": 10.176659528907916
+      },
+      "total.end_to_end": {
+        "reference_seconds": 519.284,
+        "candidate_seconds": 483.284,
+        "time_reduction_percent": 6.932622611133787
+      }
+    }
+  }
+}

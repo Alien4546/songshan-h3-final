@@ -1,0 +1,18 @@
+{
+  "scope": "ELF host-loader metadata only; numerical kernels and executable code unchanged",
+  "before_sha256": "95558315b3bab468f9c8e38a1d09fdef6fc01b4768b694a390a72976ed633ca7",
+  "after_sha256": "fae77a46294c516777580944bc3f8ac9982db81c13bcaa3cb3049140679a4c46",
+  "executable_segment_sha256": [
+    "2d869c418fe8dc9eecad95043f5e13237c150799ea4ba6c895405d8f4e4154b7"
+  ],
+  "changes": [
+    {
+      "tag": 29,
+      "old": "/public/home/aclsylqidf/infinifabric-next-staging-m2-20261117/users/76c13c2f2fbc4c338bc3626a76c18df8/h3-finals-recovery/experiments/d128-bm128_bn16-20261128_154401-75e10873/candidate",
+      "new": "$ORIGIN"
+    }
+  ],
+  "needed": [
+    "h3_nt_mha_bf16_d128_bm128_bn16_round8.so"
+  ]
+}

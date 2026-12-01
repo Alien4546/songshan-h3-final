@@ -1,0 +1,53 @@
+{
+  "official_spec": {
+    "width": 768,
+    "height": 928,
+    "steps": 50,
+    "num_frames": 124,
+    "seed": 42,
+    "fps": 24
+  },
+  "runtime_fingerprints": {
+    "official_entry_sha256": "d744878f26759bc090a3e2ed2650f9f503dc717efafe50ddf4336b93f179f69d",
+    "first_frame_sha256": "1e71abf29876f248088a11211a350ed3d26a0c68aa34f6e45738771eb2d45a22",
+    "library_hashes": {
+      "d72": "3de3855c5e8d5a52ab69ae8c6d2573dbed271c3ea6db5926caffe7cfaa6e475c",
+      "d128": "9fbe88ac857b0c5cbd70713ecbc90ea8194b381a3c4079b99e60b19915a6cfa6",
+      "d64": "95f6d080c7adb78a82af0a1443921f6c8c6e973a1b18d411279c5c3df6dc26dd",
+      "cast": "bddd31241ee287b51a8724fbee434b2169d4793330d4bd12ff82ae1ee921b54d",
+      "mha": "4ad91fd23d4f2fb758099d2f0265f07ea9944400a38c9421527ea489e92972dd"
+    }
+  },
+  "entry_sha256": "9018c1955df5797464f9a05c7a00ac92135f8b9b720b00376ac986caef10916f",
+  "support_sha256": "833d70d24c3c046a62079f904f03e10e2446750c4fe47ce62fa54ed580798254",
+  "experiment_scope": "isolated full-video trial, numerically nonidentical N16; quality not yet accepted",
+  "prior_N16_strict_result_modified": false,
+  "production_promotion": false,
+  "candidate_target_sha256": "b026e10b4b66ee3144a25c3a6f2ec365361f4292674d015d6cad7fece41e62ac",
+  "vae_candidate_sha256": "f12d4905d538f98477e8bdad5557957622d4108b7e039fa2f36dda47703046b3",
+  "effective_libraries": {
+    "d72": {
+      "path": "/public/home/aclsylqidf/infinifabric-next-staging-m2-20261117/users/76c13c2f2fbc4c338bc3626a76c18df8/h3-finals-recovery/h3-runtime/build/aot/attention72/h3_nt_mha_bf16_d72_fp32math.so",
+      "sha256": "3de3855c5e8d5a52ab69ae8c6d2573dbed271c3ea6db5926caffe7cfaa6e475c"
+    },
+    "d128": {
+      "path": "/public/home/aclsylqidf/infinifabric-next-staging-m2-20261117/users/76c13c2f2fbc4c338bc3626a76c18df8/h3-finals-recovery/experiments/bn16-numerical-replay-20261130_081348-9c351004/adapter/libh3_bm128_model_adapter.so",
+      "sha256": "95558315b3bab468f9c8e38a1d09fdef6fc01b4768b694a390a72976ed633ca7"
+    },
+    "d64": {
+      "path": "/public/home/aclsylqidf/infinifabric-next-staging-m2-20261117/users/76c13c2f2fbc4c338bc3626a76c18df8/h3-finals-recovery/experiments/d64-vae_d64_bm128-20261128_103212-ce6a42d3/candidate/h3_nt_mha_bf16_d64_bm128_round1.so",
+      "sha256": "f12d4905d538f98477e8bdad5557957622d4108b7e039fa2f36dda47703046b3"
+    },
+    "cast": {
+      "path": "/public/home/aclsylqidf/infinifabric-next-staging-m2-20261117/users/76c13c2f2fbc4c338bc3626a76c18df8/h3-finals-recovery/h3-runtime/build/aot/cast/libsongshan_nt_cast.so",
+      "sha256": "bddd31241ee287b51a8724fbee434b2169d4793330d4bd12ff82ae1ee921b54d"
+    },
+    "mha": {
+      "path": "/public/home/aclsylqidf/infinifabric-next-staging-m2-20261117/users/76c13c2f2fbc4c338bc3626a76c18df8/h3-finals-recovery/h3-runtime/build/install/lib/libsongshan_nt_mha.so",
+      "sha256": "4ad91fd23d4f2fb758099d2f0265f07ea9944400a38c9421527ea489e92972dd"
+    }
+  },
+  "passed_vae_decode_run": "vae-decode-ab-20261128_110700-54dafc91",
+  "installed_libraries_replaced": false,
+  "official_script_modified": false
+}

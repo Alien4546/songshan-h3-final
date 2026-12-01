@@ -1,0 +1,106 @@
+{
+  "spec": {
+    "width": 768,
+    "height": 928,
+    "steps": 50,
+    "num_frames": 124,
+    "seed": 42,
+    "fps": 24
+  },
+  "official_entry_sha256": "d744878f26759bc090a3e2ed2650f9f503dc717efafe50ddf4336b93f179f69d",
+  "first_frame_sha256": "1e71abf29876f248088a11211a350ed3d26a0c68aa34f6e45738771eb2d45a22",
+  "official_entry_commit": "65deb91f840ebaef752d028fad2f3217ce0950f4",
+  "argv": [
+    "/usr/local/bin/python3",
+    "-u",
+    "/public/home/aclsylqidf/infinifabric-next-staging-m2-20261117/users/76c13c2f2fbc4c338bc3626a76c18df8/h3-finals-recovery/h3-runtime/InfiniLM-offline/examples/songshan_h3/run_fl2va.py",
+    "--build-dir",
+    "/public/home/aclsylqidf/infinifabric-next-staging-m2-20261117/users/76c13c2f2fbc4c338bc3626a76c18df8/h3-finals-recovery/h3-runtime/build",
+    "--profile-json",
+    "/public/home/aclsylqidf/infinifabric-next-staging-m2-20261117/users/76c13c2f2fbc4c338bc3626a76c18df8/h3-finals-recovery/results/fl2va-n16-vae128-trial-20261130_082601-08c65f84/profile.json",
+    "--",
+    "--model-path",
+    "/public/home/aclsylqidf/shared/MiniMax-H3/diffusers",
+    "--first-frame",
+    "/public/home/aclsylqidf/infinifabric-next-staging-m2-20261117/users/76c13c2f2fbc4c338bc3626a76c18df8/h3-finals-recovery/h3-runtime/Golde33443.jpg",
+    "--text",
+    "A dog falls asleep",
+    "--gpus",
+    "0,1,2,3,4,5,6,7",
+    "--width",
+    "768",
+    "--height",
+    "928",
+    "--num-frames",
+    "124",
+    "--steps",
+    "50",
+    "--seed",
+    "42",
+    "--output",
+    "/public/home/aclsylqidf/infinifabric-next-staging-m2-20261117/users/76c13c2f2fbc4c338bc3626a76c18df8/h3-finals-recovery/results/fl2va-n16-vae128-trial-20261130_082601-08c65f84/dog_falls_asleep.mp4"
+  ],
+  "argv_role": "canonical validated launcher command; actual execution is through this declared in-process compatibility layer",
+  "actual_process_argv": [
+    "/public/home/aclsylqidf/infinifabric-next-staging-m2-20261117/users/76c13c2f2fbc4c338bc3626a76c18df8/h3-finals-recovery/results/fl2va-n16-vae128-trial-20261130_082601-08c65f84/experiment_entry.py"
+  ],
+  "actual_official_script_argv": [
+    "/public/home/aclsylqidf/infinifabric-next-staging-m2-20261117/users/76c13c2f2fbc4c338bc3626a76c18df8/h3-finals-recovery/h3-runtime/InfiniLM-offline/examples/minimax_h3.py",
+    "fl2va",
+    "--model-path",
+    "/public/home/aclsylqidf/shared/MiniMax-H3/diffusers",
+    "--first-frame",
+    "/public/home/aclsylqidf/infinifabric-next-staging-m2-20261117/users/76c13c2f2fbc4c338bc3626a76c18df8/h3-finals-recovery/h3-runtime/Golde33443.jpg",
+    "--text",
+    "A dog falls asleep",
+    "--gpus",
+    "0,1,2,3,4,5,6,7",
+    "--width",
+    "768",
+    "--height",
+    "928",
+    "--num-frames",
+    "124",
+    "--steps",
+    "50",
+    "--seed",
+    "42",
+    "--output",
+    "/public/home/aclsylqidf/infinifabric-next-staging-m2-20261117/users/76c13c2f2fbc4c338bc3626a76c18df8/h3-finals-recovery/results/fl2va-n16-vae128-trial-20261130_082601-08c65f84/dog_falls_asleep.mp4"
+  ],
+  "aot_hashes": {
+    "d72": "3de3855c5e8d5a52ab69ae8c6d2573dbed271c3ea6db5926caffe7cfaa6e475c",
+    "d128": "95558315b3bab468f9c8e38a1d09fdef6fc01b4768b694a390a72976ed633ca7",
+    "d64": "f12d4905d538f98477e8bdad5557957622d4108b7e039fa2f36dda47703046b3",
+    "cast": "bddd31241ee287b51a8724fbee434b2169d4793330d4bd12ff82ae1ee921b54d",
+    "mha": "4ad91fd23d4f2fb758099d2f0265f07ea9944400a38c9421527ea489e92972dd"
+  },
+  "effective_libraries": {
+    "d72": {
+      "path": "/public/home/aclsylqidf/infinifabric-next-staging-m2-20261117/users/76c13c2f2fbc4c338bc3626a76c18df8/h3-finals-recovery/h3-runtime/build/aot/attention72/h3_nt_mha_bf16_d72_fp32math.so",
+      "sha256": "3de3855c5e8d5a52ab69ae8c6d2573dbed271c3ea6db5926caffe7cfaa6e475c"
+    },
+    "d128": {
+      "path": "/public/home/aclsylqidf/infinifabric-next-staging-m2-20261117/users/76c13c2f2fbc4c338bc3626a76c18df8/h3-finals-recovery/experiments/bn16-numerical-replay-20261130_081348-9c351004/adapter/libh3_bm128_model_adapter.so",
+      "sha256": "95558315b3bab468f9c8e38a1d09fdef6fc01b4768b694a390a72976ed633ca7"
+    },
+    "d64": {
+      "path": "/public/home/aclsylqidf/infinifabric-next-staging-m2-20261117/users/76c13c2f2fbc4c338bc3626a76c18df8/h3-finals-recovery/experiments/d64-vae_d64_bm128-20261128_103212-ce6a42d3/candidate/h3_nt_mha_bf16_d64_bm128_round1.so",
+      "sha256": "f12d4905d538f98477e8bdad5557957622d4108b7e039fa2f36dda47703046b3"
+    },
+    "cast": {
+      "path": "/public/home/aclsylqidf/infinifabric-next-staging-m2-20261117/users/76c13c2f2fbc4c338bc3626a76c18df8/h3-finals-recovery/h3-runtime/build/aot/cast/libsongshan_nt_cast.so",
+      "sha256": "bddd31241ee287b51a8724fbee434b2169d4793330d4bd12ff82ae1ee921b54d"
+    },
+    "mha": {
+      "path": "/public/home/aclsylqidf/infinifabric-next-staging-m2-20261117/users/76c13c2f2fbc4c338bc3626a76c18df8/h3-finals-recovery/h3-runtime/build/install/lib/libsongshan_nt_mha.so",
+      "sha256": "4ad91fd23d4f2fb758099d2f0265f07ea9944400a38c9421527ea489e92972dd"
+    }
+  },
+  "candidate_target_library": {
+    "path": "/public/home/aclsylqidf/infinifabric-next-staging-m2-20261117/users/76c13c2f2fbc4c338bc3626a76c18df8/h3-finals-recovery/experiments/d128-bm128_bn16-20261128_154401-75e10873/candidate/h3_nt_mha_bf16_d128_bm128_bn16_round8.so",
+    "sha256": "b026e10b4b66ee3144a25c3a6f2ec365361f4292674d015d6cad7fece41e62ac"
+  },
+  "generation_status": "completed",
+  "production_promotion": false
+}

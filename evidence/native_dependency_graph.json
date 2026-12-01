@@ -1,0 +1,244 @@
+{
+  "rows": [
+    {
+      "path": "runtime/build/install/lib/libinfiniccl.so",
+      "needed": [
+        "librccl.so.1",
+        "libinfinirt.so",
+        "libstdc++.so.6",
+        "libgcc_s.so.1",
+        "libc.so.6"
+      ],
+      "loader_search_paths": [
+        "/opt/dtk-26.04/cuda/cuda/lib64"
+      ]
+    },
+    {
+      "path": "runtime/build/install/lib/libinfinicore_cpp_api.so",
+      "needed": [
+        "libinfiniop.so",
+        "libinfiniccl.so",
+        "libinfinirt.so",
+        "libstdc++.so.6",
+        "libm.so.6",
+        "libgcc_s.so.1",
+        "libc.so.6",
+        "ld-linux-x86-64.so.2"
+      ],
+      "loader_search_paths": [
+        "/opt/dtk-26.04/cuda/cuda/lib64"
+      ]
+    },
+    {
+      "path": "runtime/build/install/lib/libinfiniop.so",
+      "needed": [
+        "libinfinirt.so",
+        "libcudart.so.12",
+        "libcublas.so.12",
+        "libgomp.so.1",
+        "libstdc++.so.6",
+        "libm.so.6",
+        "libgcc_s.so.1",
+        "libc.so.6"
+      ],
+      "loader_search_paths": [
+        "/opt/dtk-26.04/cuda/cuda/lib64"
+      ]
+    },
+    {
+      "path": "runtime/build/install/lib/libinfinirt.so",
+      "needed": [
+        "libcudart.so.12",
+        "libstdc++.so.6",
+        "libgcc_s.so.1",
+        "libc.so.6",
+        "ld-linux-x86-64.so.2"
+      ],
+      "loader_search_paths": [
+        "/opt/dtk-26.04/cuda/cuda/lib64"
+      ]
+    },
+    {
+      "path": "runtime/build/install/lib/libsongshan_nt_mha.so",
+      "needed": [
+        "libinfinicore_cpp_api.so",
+        "libgalaxyhip.so.5",
+        "libstdc++.so.6",
+        "libgcc_s.so.1",
+        "libc.so.6",
+        "ld-linux-x86-64.so.2"
+      ],
+      "loader_search_paths": [
+        "$ORIGIN:/opt/dtk-26.04/lib"
+      ]
+    },
+    {
+      "path": "runtime/InfiniCore-omp/python/infinicore/lib/libinfiniccl.so",
+      "needed": [
+        "librccl.so.1",
+        "libinfinirt.so",
+        "libstdc++.so.6",
+        "libgcc_s.so.1",
+        "libc.so.6"
+      ],
+      "loader_search_paths": [
+        "/opt/dtk-26.04/cuda/cuda/lib64"
+      ]
+    },
+    {
+      "path": "runtime/InfiniCore-omp/python/infinicore/lib/libinfinicore_cpp_api.so",
+      "needed": [
+        "libinfiniop.so",
+        "libinfiniccl.so",
+        "libinfinirt.so",
+        "libstdc++.so.6",
+        "libm.so.6",
+        "libgcc_s.so.1",
+        "libc.so.6",
+        "ld-linux-x86-64.so.2"
+      ],
+      "loader_search_paths": [
+        "/opt/dtk-26.04/cuda/cuda/lib64"
+      ]
+    },
+    {
+      "path": "runtime/InfiniCore-omp/python/infinicore/lib/libinfiniop.so",
+      "needed": [
+        "libinfinirt.so",
+        "libcudart.so.12",
+        "libcublas.so.12",
+        "libgomp.so.1",
+        "libstdc++.so.6",
+        "libm.so.6",
+        "libgcc_s.so.1",
+        "libc.so.6"
+      ],
+      "loader_search_paths": [
+        "/opt/dtk-26.04/cuda/cuda/lib64"
+      ]
+    },
+    {
+      "path": "runtime/InfiniCore-omp/python/infinicore/lib/libinfinirt.so",
+      "needed": [
+        "libcudart.so.12",
+        "libstdc++.so.6",
+        "libgcc_s.so.1",
+        "libc.so.6",
+        "ld-linux-x86-64.so.2"
+      ],
+      "loader_search_paths": [
+        "/opt/dtk-26.04/cuda/cuda/lib64"
+      ]
+    },
+    {
+      "path": "runtime/InfiniCore-omp/python/infinicore/lib/_infinicore.cpython-311-x86_64-linux-gnu.so",
+      "needed": [
+        "libinfinicore_cpp_api.so",
+        "libstdc++.so.6",
+        "libgcc_s.so.1",
+        "libc.so.6",
+        "ld-linux-x86-64.so.2"
+      ],
+      "loader_search_paths": [
+        "/opt/dtk-26.04/cuda/cuda/lib64"
+      ]
+    },
+    {
+      "path": "runtime/InfiniLM-offline/python/infinilm/lib/_infinilm.cpython-311-x86_64-linux-gnu.so",
+      "needed": [
+        "libinfinicore_cpp_api.so",
+        "libinfiniop.so",
+        "libinfiniccl.so",
+        "libstdc++.so.6",
+        "libm.so.6",
+        "libgcc_s.so.1",
+        "libc.so.6",
+        "ld-linux-x86-64.so.2"
+      ],
+      "loader_search_paths": []
+    },
+    {
+      "path": "runtime/build/aot/attention128/h3_nt_mha_bf16_d128_bm128_bn16_round8.so",
+      "needed": [
+        "libgalaxyhip.so.5",
+        "libstdc++.so.6",
+        "libgcc_s.so.1",
+        "libc.so.6"
+      ],
+      "loader_search_paths": [
+        "/opt/dtk-26.04/lib"
+      ]
+    },
+    {
+      "path": "runtime/build/aot/attention128/h3_nt_mha_bf16_d128_bm32.so",
+      "needed": [
+        "libgalaxyhip.so.5",
+        "libstdc++.so.6",
+        "libgcc_s.so.1",
+        "libc.so.6"
+      ],
+      "loader_search_paths": [
+        "/opt/dtk-26.04/lib"
+      ]
+    },
+    {
+      "path": "runtime/build/aot/attention128/libh3_bm128_model_adapter.so",
+      "needed": [
+        "h3_nt_mha_bf16_d128_bm128_bn16_round8.so"
+      ],
+      "loader_search_paths": [
+        "$ORIGIN"
+      ]
+    },
+    {
+      "path": "runtime/build/aot/attention64/h3_nt_mha_bf16_d64_bm128_round1.so",
+      "needed": [
+        "libgalaxyhip.so.5",
+        "libstdc++.so.6",
+        "libgcc_s.so.1",
+        "libc.so.6"
+      ],
+      "loader_search_paths": [
+        "/opt/dtk-26.04/lib"
+      ]
+    },
+    {
+      "path": "runtime/build/aot/attention64/h3_nt_mha_bf16_d64_fp32math.so",
+      "needed": [
+        "libgalaxyhip.so.5",
+        "libstdc++.so.6",
+        "libgcc_s.so.1",
+        "libc.so.6"
+      ],
+      "loader_search_paths": [
+        "/opt/dtk-26.04/lib"
+      ]
+    },
+    {
+      "path": "runtime/build/aot/attention72/h3_nt_mha_bf16_d72_fp32math.so",
+      "needed": [
+        "libgalaxyhip.so.5",
+        "libstdc++.so.6",
+        "libgcc_s.so.1",
+        "libc.so.6"
+      ],
+      "loader_search_paths": [
+        "/opt/dtk-26.04/lib"
+      ]
+    },
+    {
+      "path": "runtime/build/aot/cast/libsongshan_nt_cast.so",
+      "needed": [
+        "libgalaxyhip.so.5",
+        "libstdc++.so.6",
+        "libgcc_s.so.1",
+        "libc.so.6"
+      ],
+      "loader_search_paths": [
+        "/opt/dtk-26.04/lib"
+      ]
+    }
+  ],
+  "absolute_private_NEEDED_dependencies": false,
+  "LD_LIBRARY_PATH_policy": "Project and platform libraries only; private historical search-path strings are not required"
+}

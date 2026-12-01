@@ -1,0 +1,26 @@
+{
+  "spec": {
+    "width": 768,
+    "height": 928,
+    "steps": 50,
+    "num_frames": 124,
+    "seed": 42,
+    "fps": 24
+  },
+  "candidate_format": {
+    "video_codec": "h264",
+    "pixel_format": "yuv420p",
+    "audio_codec": "aac",
+    "audio_sample_rate": 32000,
+    "audio_channels": 2
+  },
+  "baseline_format": {
+    "video_codec": "h264",
+    "pixel_format": "yuv420p",
+    "audio_codec": "aac",
+    "audio_sample_rate": 32000,
+    "audio_channels": 2
+  },
+  "codecs_and_audio_format_match": true,
+  "video_sha256": "dc5cfa459e552de0360d88d36f4843e3a6e5fa2872edde2bca19a0241fbdb3a0"
+}

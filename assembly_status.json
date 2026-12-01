@@ -1,0 +1,7 @@
+{
+  "status": "assembled_pending_entry_and_checks",
+  "numerical_kernel_checksums_preserved": true,
+  "adapter_executable_code_preserved": true,
+  "source_archive_sha256": "953e6db969866634fc1e31a03a812d216458e92c11b8d193ff35941a43f1b7f3",
+  "full_GPU_reproduction": "pending"
+}

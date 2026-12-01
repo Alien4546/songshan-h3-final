@@ -1,0 +1,6 @@
+* -text
+*.md text eol=lf
+*.sh text eol=lf
+/run.py text eol=lf
+/scripts/*.py text eol=lf
+runtime/** -text
