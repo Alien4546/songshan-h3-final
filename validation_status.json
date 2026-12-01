@@ -1,0 +1,13 @@
+{
+  "transfer_file_checks": "passed10271 files",
+  "runtime_assembly": "complete",
+  "selected_GPU_kernel_SHA256_unchanged": true,
+  "adapter_executable_segments_unchanged": true,
+  "local_static_validation": "passed7 tests plus CLI validate-only and18native ELF dependency inspections",
+  "official_compatible_GPU_smoke": "pending",
+  "clean_public_checkout_full_generation": "pending",
+  "official_FL2VA_compare": "pending",
+  "official_similarity_score": null,
+  "published_commit": null,
+  "comparison_dependency_wheels": "5 fixed Linuxcp311/pure wheels verified against public PyPI SHA256 and included"
+}

@@ -1,0 +1,34 @@
+{
+  "created_at_utc": "2026-11-30T08:13:49.765942+00:00",
+  "runtime_fingerprints": {
+    "official_entry_sha256": "d744878f26759bc090a3e2ed2650f9f503dc717efafe50ddf4336b93f179f69d",
+    "first_frame_sha256": "1e71abf29876f248088a11211a350ed3d26a0c68aa34f6e45738771eb2d45a22",
+    "library_hashes": {
+      "d72": "3de3855c5e8d5a52ab69ae8c6d2573dbed271c3ea6db5926caffe7cfaa6e475c",
+      "d128": "9fbe88ac857b0c5cbd70713ecbc90ea8194b381a3c4079b99e60b19915a6cfa6",
+      "d64": "95f6d080c7adb78a82af0a1443921f6c8c6e973a1b18d411279c5c3df6dc26dd",
+      "cast": "bddd31241ee287b51a8724fbee434b2169d4793330d4bd12ff82ae1ee921b54d",
+      "mha": "4ad91fd23d4f2fb758099d2f0265f07ea9944400a38c9421527ea489e92972dd"
+    }
+  },
+  "captured_generation_configuration": {
+    "width": 768,
+    "height": 928,
+    "steps": 50,
+    "num_frames": 124,
+    "seed": 42,
+    "fps": 24
+  },
+  "candidate_library": "/public/home/aclsylqidf/infinifabric-next-staging-m2-20261117/users/76c13c2f2fbc4c338bc3626a76c18df8/h3-finals-recovery/experiments/d128-bm128_bn16-20261128_154401-75e10873/candidate/h3_nt_mha_bf16_d128_bm128_bn16_round8.so",
+  "candidate_sha256": "b026e10b4b66ee3144a25c3a6f2ec365361f4292674d015d6cad7fece41e62ac",
+  "adapter": "/public/home/aclsylqidf/infinifabric-next-staging-m2-20261117/users/76c13c2f2fbc4c338bc3626a76c18df8/h3-finals-recovery/experiments/bn16-numerical-replay-20261130_081348-9c351004/adapter/libh3_bm128_model_adapter.so",
+  "adapter_sha256": "95558315b3bab468f9c8e38a1d09fdef6fc01b4768b694a390a72976ed633ca7",
+  "baseline_adapter": "/public/home/aclsylqidf/infinifabric-next-staging-m2-20261117/users/76c13c2f2fbc4c338bc3626a76c18df8/h3-finals-recovery/experiments/bm128-model-replay-20261128_081804-17cdc0b7/adapter/libh3_bm128_model_adapter.so",
+  "baseline_adapter_sha256": "9550544d3dd4349ddc0abbe15b43601de782328f566d6b48ad0293f78e82f66f",
+  "captured_inputs_sha256": "ebb3739da5b097a6987dae1fc670a9d6127e8f48c35fbb3dd822de43b46477d0",
+  "captured_output_sha256": "ada2f50b246f52e0cdeea6043f94fcb37928f0ccacbca0780528041dafcb3ef2",
+  "support_script_sha256": "bfc665d159b9eef50655c70a1b601a326bbef53028549f5c3fceae3aae2ec61e",
+  "diagnostic_report": "/public/home/aclsylqidf/infinifabric-next-staging-m2-20261117/users/76c13c2f2fbc4c338bc3626a76c18df8/h3-finals-recovery/experiments/official-round1-20261128_061434-551c78dd/diagnostic_report.json",
+  "operator_report": "/public/home/aclsylqidf/infinifabric-next-staging-m2-20261117/users/76c13c2f2fbc4c338bc3626a76c18df8/h3-finals-recovery/experiments/d128-bm128_bn16-20261128_154401-75e10873/bm128_bn16_report.json",
+  "installed_libraries_replaced": false
+}

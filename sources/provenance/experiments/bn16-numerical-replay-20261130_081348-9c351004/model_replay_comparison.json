@@ -1,0 +1,73 @@
+{
+  "status": "model_error_diagnostic_completed",
+  "repeat_stability_and_input_checks_passed": true,
+  "n32_warm_mean_seconds": 9.175636931322515,
+  "n16_warm_mean_seconds": 8.086051523685455,
+  "fixed_input_forward_speedup": 1.1347487589518164,
+  "time_reduction_percent": 11.874765924069896,
+  "candidate_vs_same_input_reference": [
+    {
+      "repeat": 0,
+      "metrics": {
+        "sample": {
+          "exact_equal": false,
+          "finite": true,
+          "mae": 0.022915100620825697,
+          "max_abs": 0.44756245613098145,
+          "relative_rmse": 0.017731782657698456
+        },
+        "audio_sample": {
+          "exact_equal": false,
+          "finite": true,
+          "mae": 0.01718472603721054,
+          "max_abs": 0.10215424001216888,
+          "relative_rmse": 0.02086221192746647
+        }
+      }
+    },
+    {
+      "repeat": 1,
+      "metrics": {
+        "sample": {
+          "exact_equal": false,
+          "finite": true,
+          "mae": 0.022915100620825697,
+          "max_abs": 0.44756245613098145,
+          "relative_rmse": 0.017731782657698456
+        },
+        "audio_sample": {
+          "exact_equal": false,
+          "finite": true,
+          "mae": 0.01718472603721054,
+          "max_abs": 0.10215424001216888,
+          "relative_rmse": 0.02086221192746647
+        }
+      }
+    },
+    {
+      "repeat": 2,
+      "metrics": {
+        "sample": {
+          "exact_equal": false,
+          "finite": true,
+          "mae": 0.022915100620825697,
+          "max_abs": 0.44756245613098145,
+          "relative_rmse": 0.017731782657698456
+        },
+        "audio_sample": {
+          "exact_equal": false,
+          "finite": true,
+          "mae": 0.01718472603721054,
+          "max_abs": 0.10215424001216888,
+          "relative_rmse": 0.02086221192746647
+        }
+      }
+    }
+  ],
+  "ready_for_model_error_review": true,
+  "eligible_for_full_video_regression": false,
+  "production_promotion": false,
+  "installed_libraries_replaced": false,
+  "scope": "First official-shape H3 forward diagnostic only. No quality threshold invented for promotion; inspect measured model errors before any video experiment.",
+  "work": "/public/home/aclsylqidf/infinifabric-next-staging-m2-20261117/users/76c13c2f2fbc4c338bc3626a76c18df8/h3-finals-recovery/experiments/bn16-numerical-replay-20261130_081348-9c351004"
+}
