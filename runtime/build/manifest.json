@@ -1,0 +1,28 @@
+{
+  "target": "gfx936",
+  "core_dir": "../InfiniCore-omp",
+  "lm_dir": "../InfiniLM-offline",
+  "dtk_root": "/opt/dtk",
+  "libraries": {
+    "d72": {
+      "path": "aot/attention72/h3_nt_mha_bf16_d72_fp32math.so",
+      "sha256": "3de3855c5e8d5a52ab69ae8c6d2573dbed271c3ea6db5926caffe7cfaa6e475c"
+    },
+    "d128": {
+      "path": "aot/attention128/libh3_bm128_model_adapter.so",
+      "sha256": "fae77a46294c516777580944bc3f8ac9982db81c13bcaa3cb3049140679a4c46"
+    },
+    "d64": {
+      "path": "aot/attention64/h3_nt_mha_bf16_d64_bm128_round1.so",
+      "sha256": "f12d4905d538f98477e8bdad5557957622d4108b7e039fa2f36dda47703046b3"
+    },
+    "cast": {
+      "path": "aot/cast/libsongshan_nt_cast.so",
+      "sha256": "bddd31241ee287b51a8724fbee434b2169d4793330d4bd12ff82ae1ee921b54d"
+    },
+    "mha": {
+      "path": "install/lib/libsongshan_nt_mha.so",
+      "sha256": "4ad91fd23d4f2fb758099d2f0265f07ea9944400a38c9421527ea489e92972dd"
+    }
+  }
+}
